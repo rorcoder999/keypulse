@@ -1,5 +1,5 @@
 {
-  "mode": "Screen Sync",
+  "mode": "Screen + Beat",
   "colors": [
     "#FF0000",
     "#FF8000",
@@ -15,12 +15,12 @@
   "min_gap_ms": 177,
   "fade_ms": 60,
   "react_gain": 1.23,
-  "min_brightness": 6,
+  "min_brightness": 19,
   "max_brightness": 100,
   "idle_color_cycle": false,
-  "sync_logo": false,
+  "sync_logo": true,
   "predict_beats": false,
-  "acer_mode": "WAVE",
+  "acer_mode": "OPMODE",
   "beat_lead_ms": 0,
   "screen_layout": "Per zone (left \u2192 right)",
   "screen_boost": 2.0,
@@ -33,5 +33,5 @@
   "drop_burst": true,
   "album_colors": false,
   "auto_trigger": "Music (not speech)",
-  "ui_tab": 4
+  "ui_tab": 0
 }
